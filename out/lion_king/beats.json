@@ -1,0 +1,104 @@
+{
+  "project_name": "lion_king",
+  "topic": "जंगल का राजा शेर क्या खाता है और इंसान को देखकर क्या करता है?",
+  "language": "hi",
+  "aspect_ratio": "9:16",
+  "style_preset": "zackd_3d_stylized",
+  "narrator_voice": "preset_hindi_male",
+  "character_sheets_required": [
+    "lion_turnaround",
+    "safari_explorer_turnaround"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_1",
+      "narration": "क्या आप जानते हैं जंगल का राजा शेर क्या खाता है और इंसान को देखकर क्या करता है?",
+      "title_hi": "जंगल का राजा",
+      "title_en": "King of the Jungle Hook",
+      "hook": true,
+      "shots": [
+        {
+          "shot_id": "beat_1_a",
+          "type": "wide",
+          "duration_sec": 8.0,
+          "scene_description": "Stylized 3D adult male lion with a full golden mane standing proudly on a rock at golden-hour in the African savanna, then lowering its head and staring straight into the camera. Clay-like fur, dramatic rim light, shallow depth of field.",
+          "camera_move": "push_in",
+          "character_refs": ["lion_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_2",
+      "narration": "शेर एक मांसाहारी जानवर है। यह हिरण, ज़ेब्रा और भैंस जैसे जानवरों का शिकार करके अपना पेट भरता है।",
+      "title_hi": "शेर का भोजन",
+      "title_en": "What the Lion Eats",
+      "hook": false,
+      "shots": [
+        {
+          "shot_id": "beat_2_a",
+          "type": "wide",
+          "duration_sec": 8.0,
+          "scene_description": "Stylized 3D lioness stalking low through tall savanna grass toward a herd of deer, zebra and buffalo grazing in the distance. Tension and speed, dust in the air, warm sunlight. Non-graphic, no blood or injury.",
+          "camera_move": "pan_right",
+          "character_refs": ["lion_turnaround"],
+          "zoom_impact": false
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_3",
+      "narration": "शेर ज्यादातर अफ्रीका के जंगलों और घास के मैदानों में रहता है। यह अपने परिवार यानी झुंड के साथ रहना पसंद करता है।",
+      "title_hi": "शेर का घर और परिवार",
+      "title_en": "Home and Pride",
+      "hook": false,
+      "shots": [
+        {
+          "shot_id": "beat_3_a",
+          "type": "wide",
+          "duration_sec": 8.0,
+          "scene_description": "Stylized 3D pride of lions resting together under an acacia tree on the African savanna: a male with a mane, lionesses and two playful cubs. Soft golden light, warm and peaceful family mood.",
+          "camera_move": "pull_out",
+          "character_refs": ["lion_turnaround"],
+          "zoom_impact": false
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_4",
+      "narration": "लेकिन सोचिए, अगर कोई इंसान शेर के सामने आ जाए तो क्या होगा? शेर इंसान को देखकर सतर्क हो सकता है। अगर उसे खतरा महसूस हुआ, तो वह हमला भी कर सकता है।",
+      "title_hi": "शेर और इंसान आमने-सामने",
+      "title_en": "Lion Meets Human",
+      "hook": false,
+      "shots": [
+        {
+          "shot_id": "beat_4_a",
+          "type": "detail",
+          "duration_sec": 8.0,
+          "scene_description": "Stylized 3D safari explorer appearing at the edge of tall grass, frozen in surprise. The lion in the foreground slowly turns its head, ears pricked up, eyes narrowing, body tense and alert, a low warning growl. Dramatic close-up on the lion's eyes with the small explorer in the background. Suspenseful but not graphic.",
+          "camera_move": "push_in",
+          "character_refs": ["lion_turnaround", "safari_explorer_turnaround"],
+          "zoom_impact": true
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_5",
+      "narration": "इसलिए कभी भी शेर के पास जाने या उसे छूने की कोशिश न करें। याद रखिए, जंगल उनका घर है और हमें उनकी दुनिया का सम्मान करना चाहिए।",
+      "title_hi": "दूर रहें, सम्मान करें",
+      "title_en": "Respect Their World",
+      "hook": false,
+      "shots": [
+        {
+          "shot_id": "beat_5_a",
+          "type": "wide",
+          "duration_sec": 8.0,
+          "scene_description": "Stylized 3D explorer calmly stepping back with a raised open palm as a safe-distance gesture while the lion relaxes and gazes at the sunset horizon. Wide cinematic savanna at sunset, glowing orange sky, peaceful resolution mood.",
+          "camera_move": "pull_out",
+          "character_refs": ["lion_turnaround", "safari_explorer_turnaround"],
+          "zoom_impact": false
+        }
+      ]
+    }
+  ]
+}
